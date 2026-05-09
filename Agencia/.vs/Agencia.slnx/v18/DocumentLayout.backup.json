@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|c:\\users\\tito\\desktop\\5to semestre\\programaci\u00F3n 3\\2do modulo\\agencia\\agencia\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\agencia\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|c:\\users\\tito\\desktop\\5to semestre\\programaci\u00F3n 3\\2do modulo\\agencia\\agencia\\capa datos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\capa datos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|c:\\users\\tito\\desktop\\5to semestre\\programaci\u00F3n 3\\2do modulo\\agencia\\agencia\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|c:\\users\\tito\\desktop\\5to semestre\\programaci\u00F3n 3\\2do modulo\\agencia\\agencia\\frmclienes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmclienes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|c:\\users\\tito\\desktop\\5to semestre\\programaci\u00F3n 3\\2do modulo\\agencia\\agencia\\frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmcategorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\agencia\\capa datos\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\capa datos\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|c:\\users\\tito\\desktop\\5to semestre\\programaci\u00F3n 3\\2do modulo\\agencia\\agencia\\frmclienes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmclienes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\agencia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\agencia\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\agencia\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\agencia\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E8D3FB68-A314-4429-AF66-524744CA2190}|Agencia\\Agencia.csproj|solutionrelative:agencia\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmVentas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmVentas.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmVentas.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmVentas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Agencia\\FrmVentas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:44:42.63Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmVentas.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmVentas.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmVentas.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmVentas.cs",
+              "RelativeToolTip": "Agencia\\FrmVentas.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwEEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:44:45.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\capa Datos\\Cliente.cs",
+              "RelativeDocumentMoniker": "Agencia\\capa Datos\\Cliente.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\capa Datos\\Cliente.cs",
+              "RelativeToolTip": "Agencia\\capa Datos\\Cliente.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv2oAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:54:56.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmProductos.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmProductos.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Agencia\\FrmProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T15:36:41.499Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmClienes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmClienes.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmClienes.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmClienes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Agencia\\FrmClienes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:58:25.354Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmCategorias.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmCategorias.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmCategorias.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmCategorias.cs",
+              "RelativeToolTip": "Agencia\\FrmCategorias.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAiwHIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T15:10:28.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\capa Datos\\Proveedor.cs",
+              "RelativeDocumentMoniker": "Agencia\\capa Datos\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\capa Datos\\Proveedor.cs",
+              "RelativeToolTip": "Agencia\\capa Datos\\Proveedor.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAjwHEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:35:21.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmClienes.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmClienes.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmClienes.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmClienes.cs",
+              "RelativeToolTip": "Agencia\\FrmClienes.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAawJYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T14:58:27.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\Program.cs",
+              "RelativeDocumentMoniker": "Agencia\\Program.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\Program.cs",
+              "RelativeToolTip": "Agencia\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:44:38.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmMenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmMenuPrincipal.cs",
+              "RelativeToolTip": "Agencia\\FrmMenuPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:33:30.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "Agencia\\FrmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Agencia\\FrmMenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T05:51:13.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\Form1.cs",
+              "RelativeDocumentMoniker": "Agencia\\Form1.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\5to semestre\\Programaci\u00F3n 3\\2do modulo\\Agencia\\Agencia\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Agencia\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T19:09:23.642Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
